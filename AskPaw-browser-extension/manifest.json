@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "AskPaw · AskGPT 右键提问",
+  "version": "0.2.0",
+  "description": "把选中文字与来源链接交给本机学习小爪，不自动发送给模型。",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "permissions": [
+    "contextMenus",
+    "notifications"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:17641/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
